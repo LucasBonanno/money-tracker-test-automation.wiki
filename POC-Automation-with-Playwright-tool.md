@@ -6,7 +6,7 @@ This Report will help to have a metric on how efficient the Playwright automatio
 - Bring relevant and objective information regarding test results.
 - Decide with the team which will be the best application automation tools to be use.
 
-#### Test:
+#### POC Test
 
 Develop at least a simple front and back test using Playwright to allow to have an analysis.
 
@@ -151,7 +151,7 @@ Develop at least a simple front and back test using Playwright to allow to have 
 - REST-assured does not need direct handling in the code to have a clear and readable log.
 - Performance equal to Playwright.
 
-##### Notes and Considerations:
+##### Notes and Considerations
 
 Both tools cover the needs required by the project. And there is some smooth difference between them.
 **Playwright:**
