@@ -1,3 +1,2 @@
-- ### Automation & QA
-  - ### [POC - Playwright Automation Tool](https://github.com/parslylabs/docs/wiki/POC-Playwright-Automation-Tool)
-  - ### [Test Plan](https://github.com/parslylabs/docs/wiki/Test-Plan)
+- ### [POC - Playwright Automation Tool](https://github.com/LucasBonanno/money-tracker-test-automation/wiki//POC-Playwright-Automation-Tool)
+- ### [Test Plan](https://github.com/LucasBonanno/money-tracker-test-automation/wiki/Test-Plan)
