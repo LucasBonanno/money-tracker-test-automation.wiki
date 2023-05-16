@@ -1,0 +1,3 @@
+- ### Automation & QA:
+  - ### [POC - Playwright Automation Tool](https://github.com/parslylabs/docs/wiki/poc-Playwright-Automation-Toll)
+  - ### [Test Plan](https://github.com/parslylabs/docs/wiki/Test-Plan)
