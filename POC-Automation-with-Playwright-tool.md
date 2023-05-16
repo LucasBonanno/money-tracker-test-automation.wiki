@@ -1,6 +1,3 @@
-- ### [POC - Automation with the Playwright tool](###POC-Automation-with-Playwright-tool)
-
-
 #### Overview
 This Report will help to have a metric on how efficient the Playwright automation tool can be compared to Selenium for UI tests and REST-assured for API tests.
 
