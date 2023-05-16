@@ -1,4 +1,4 @@
-- # POC - Automation with Palywright Tool
+- # POC - test Automation with Palywright Tool
 
 ## Overview
 This Report will help to have a metric on how efficient the Playwright automation tool can be compared to Selenium for UI tests and REST-assured for API tests.
