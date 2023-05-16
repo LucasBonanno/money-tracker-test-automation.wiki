@@ -1,4 +1,3 @@
-# POC Automation with Playwright tool
 - ### [POC - Automation with the Playwright tool](###POC-Automation-with-Playwright-tool)
 
 
