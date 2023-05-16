@@ -10,7 +10,7 @@ This Report will help to have a metric on how efficient the Playwright automatio
 - Bring relevant and objective information regarding test results.
 - Decide with the team which will be the best application automation tools to be use.
 
-#### Test Strategy
+#### Test:
 
 Develop at least a simple front and back test using Playwright to allow to have an analysis.
 
@@ -27,7 +27,7 @@ Develop at least a simple front and back test using Playwright to allow to have 
         <version>5.9.3</version>
     </dependency>
 
-##### COMMENTS:
+**COMMENTS:**
 - Playwright only needs one dependency to run in UI and API.
 
 **Dependencies for using Selenium and REST-assured to automate UI and API:**
@@ -53,7 +53,7 @@ Develop at least a simple front and back test using Playwright to allow to have 
 		<version>${rest.assured.version}</version>
 	</dependency>
 
-##### COMMENTS:
+**COMMENTS:**
 - Selenium - For UI only, needs one or more dependents. The dependency io.github.bonigarcia (unofficial dependency) is necessary to easily manage the required driver, it is not exactly mandatory.
 - REST-assured - For API only, needs one or more dependencies. Your Dependencies have some vulnerabilities, according to the maven repository.
 
@@ -77,7 +77,7 @@ Develop at least a simple front and back test using Playwright to allow to have 
         page.screenshot(new Page.ScreenshotOptions().setPath(Paths.get("example.png")));
     } 
 
-##### COMMENTS:
+**COMMENTS:**
 - Playwright demonstrated high performance by not needing a driver to run. Writing code is the same as in Selenium.
 - The playwright presented a performance of 3 - 5 in the total of the test, that's an average of about 2 min and half seconds in a pool of 500 tests.
 
@@ -103,7 +103,7 @@ Develop at least a simple front and back test using Playwright to allow to have 
         assertThat(URL, "https://staging.parsly.net/login/onboarding" ); assertThat(page).hasURL(Pattern.compile(".*onboarding"));
     } 
 
-#### COMMENTS:
+**COMMENTS:**
 - Selenium is less performance efficient because it needs a driver to run. This is necessary to configure manually.
 - To upload a driver and start the selenium on average it takes about 3 - 5 seconds for each test and for a simple login test itself something like 3 - 5 to run. This would average about 4 min in a pool of 500 tests.
 
@@ -129,7 +129,7 @@ Develop at least a simple front and back test using Playwright to allow to have 
         playwright.close();
     } 
 
-##### COMMENTS:
+**COMMENTS:**
 - Playwright needs to close the request layer explicitly.
 - Log not very readable, needs direct handling in the code.
 - Performance is the same as REST-assured.
@@ -151,7 +151,7 @@ Develop at least a simple front and back test using Playwright to allow to have 
             .all();
     }
 
-##### COMMENTS:
+**COMMENTS:**
 - REST-assured does not need direct handling in the code to have a clear and readable log.
 - Performance equal to Playwright.
 
@@ -167,8 +167,8 @@ Both tools cover the needs required by the project. And there is some smooth dif
 - REST-assured para APIs, It is a tool already used and maintained for a long time and by most automation projects.
 
 ### Links:
-- #### [POC - Repository](https://github.com/parslylabs/parsly-qa/tree/poc)
-- #### [Playwright](https://playwright.dev/java/)
-- #### [Selenium](https://www.selenium.dev/)
-- #### [REST-assured](https://rest-assured.io/)
+-  [POC - Repository](https://github.com/parslylabs/parsly-qa/tree/poc)
+-  [Playwright](https://playwright.dev/java/)
+-  [Selenium](https://www.selenium.dev/)
+-  [REST-assured](https://rest-assured.io/)
 
