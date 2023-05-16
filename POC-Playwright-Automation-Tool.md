@@ -1,12 +1,12 @@
-#### Overview
+# Overview
 This Report will help to have a metric on how efficient the Playwright automation tool can be compared to Selenium for UI tests and REST-assured for API tests.
 
-#### Goals
+# Goals
 - Develop a POC using Playwright.
 - Bring relevant and objective information regarding test results.
 - Decide with the team which will be the best application automation tools to be use.
 
-#### Test:
+# Test:
 
 Develop at least a simple front and back test using Playwright to allow to have an analysis.
 
@@ -151,7 +151,7 @@ Develop at least a simple front and back test using Playwright to allow to have 
 - REST-assured does not need direct handling in the code to have a clear and readable log.
 - Performance equal to Playwright.
 
-##### Notes and Considerations:
+# Notes and Considerations:
 
 Both tools cover the needs required by the project. And there is some smooth difference between them.
 **Playwright:**
@@ -162,7 +162,7 @@ Both tools cover the needs required by the project. And there is some smooth dif
 - Selenium is a tool already used and maintained for a long time and by most automation projects.
 - REST-assured para APIs, It is a tool already used and maintained for a long time and by most automation projects.
 
-### Links:
+# Links:
 -  [POC - Repository](https://github.com/parslylabs/parsly-qa/tree/poc)
 -  [Playwright](https://playwright.dev/java/)
 -  [Selenium](https://www.selenium.dev/)
